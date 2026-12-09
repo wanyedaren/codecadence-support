@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeCadence — CPR &amp; ACLS Timer Support</title>
+  <style>
+    :root {
+      --bg: #080d16;
+      --card: #101827;
+      --border: #1f2b3f;
+      --text: #f3f6fc;
+      --muted: #98a6be;
+      --emerald: #22c55e;
+      --sky: #38bdf8;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0f1b2e 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 72px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header { margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .lead { color: var(--muted); font-size: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 { font-size: 19px; font-weight: 700; margin-bottom: 12px; }
+    h3 { font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: #fff; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cta {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--emerald);
+      color: #05130a;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 11px 18px;
+      border-radius: 12px;
+    }
+    .cta:hover { text-decoration: none; opacity: 0.92; }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .nav-links { display: flex; gap: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">2025 AHA Guidelines Aligned · iOS &amp; iPadOS</div>
+      <h1>CodeCadence Support</h1>
+      <p class="lead">Eyes-free CPR &amp; ACLS resuscitation timer, zero-drift metronome, offline voice cues, and Zero-PHI documentation aid.</p>
+    </header>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>Have a question, feature suggestion, or bug report? Reach out directly and we typically respond within 24 hours.</p>
+      <a class="cta" href="mailto:896275033@qq.com?subject=CodeCadence%20Support">Email 896275033@qq.com</a>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Does CodeCadence require a subscription?</h3>
+      <p>No. Core resuscitation timers (CPR 2:00, Epinephrine 3–5 min, Shock interval), the 100–120 BPM metronome, 21 offline voice cues, Lock Screen Live Activity, and EHR plain-text copy are free forever. CodeCadence Pro is a single <strong>$5.99 one-time lifetime unlock</strong> with zero subscriptions.</p>
+
+      <h3>How do I restore my Pro purchase on a new iPhone or iPad?</h3>
+      <p>Open <strong>Settings → Upgrade to Pro → Restore Previous Purchase</strong> while signed in with the same Apple Account.</p>
+
+      <h3>Why doesn’t the metronome stop when my iPhone is on Silent mode?</h3>
+      <p>CodeCadence uses Apple’s clinical audio playback session so compression beats and countdown voice alerts remain audible during emergencies even if the hardware Mute switch is flipped. Tap <strong>Mute</strong> or <strong>Voice</strong> in the top bar anytime to silence audio instantly.</p>
+
+      <h3>Can I edit timestamps or add missed events after a code ends?</h3>
+      <p>Yes. Open any completed log in the <strong>History</strong> tab (or right after selecting ROSC / TOD) and tap <strong>Edit Log / Add Missed Events</strong>. Updated timestamps and notes automatically refresh both EHR plain-text and PDF exports.</p>
+
+      <h3>Does CodeCadence collect any patient data (PHI)?</h3>
+      <p>Never. CodeCadence is strictly Zero-PHI, requires no login, has no cloud servers, and contains zero analytics or advertising SDKs. All anonymous logs stay encrypted locally on your device.</p>
+    </section>
+
+    <section class="card">
+      <h2>Clinical Reference &amp; Disclaimer</h2>
+      <p>Default resuscitation intervals follow the publicly available <a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines" target="_blank" rel="noopener">2025 American Heart Association (AHA) Guidelines for CPR &amp; ECC</a>.</p>
+      <p style="margin-top: 10px;">CodeCadence is strictly a timekeeping, metronome, and documentation aid for trained healthcare providers and students. It is not a regulated medical device and must not replace clinical judgment or official hospital EHR systems.</p>
+    </section>
+
+    <footer>
+      <span>© 2026 CodeCadence</span>
+      <div class="nav-links">
+        <a href="./index.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
